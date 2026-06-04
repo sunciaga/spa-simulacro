@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Brian Martínez",
+      "email": "manager@test.com",
+      "password": "1234",
+      "role": "manager"
+    },
+    {
+      "id": 2,
+      "name": "Alberto Armas",
+      "email": "user@test.com",
+      "password": "abcd",
+      "role": "collaborator"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Rediseño de la Web Corporativa Pasada",
+      "description": "Renovación total del sitio institucional para mejorar la conversión y actualizar la experiencia de usuario.",
+      "status": "Completed",
+      "assignedTo": 2,
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": 2,
+      "name": "MVP de la App Móvil",
+      "description": "Desarrollo de la primera versión funcional para el personal en terreno, enfocada en reportes rápidos.",
+      "status": "Pending",
+      "assignedTo": 2,
+      "createdAt": "2024-02-05"
+    },
+    {
+      "id": 3,
+      "name": "Migración de la API interna",
+      "description": "Traspaso de los servicios antiguos hacia la nueva arquitectura para mejorar los tiempos de respuesta.",
+      "status": "Completed",
+      "assignedTo": 1,
+      "createdAt": "2024-01-20"
+    },
+    {
+      "id": 4,
+      "name": "Automatización del Despliegue (CI/CD)",
+      "description": "Configuración del flujo para empaquetar y subir cambios a producción de forma automática y segura.",
+      "status": "In Progress",
+      "assignedTo": 1,
+      "createdAt": "2024-03-01"
+    },
+    {
+      "id": 5,
+      "name": "Librería de Componentes Gráficos",
+      "description": "Creación del sistema de diseño unificado para que todos nuestros productos mantengan la misma identidad visual.",
+      "status": "Pending",
+      "assignedTo": 2,
+      "createdAt": "2024-03-12"
+    }
+  ]
+}
