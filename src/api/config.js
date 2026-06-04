@@ -1,6 +1,6 @@
 // Base API URL — json-server runs on port 3001
 
-export const API_BASE = 'http://localhost:3000';
+export const API_BASE = 'http://localhost:3001';
 
 /**
  * Generic fetch wrapper with error handling and optional loader.
